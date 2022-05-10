@@ -1,3 +1,15 @@
-# Konfigurasi
+# Debug Mode
 
-todo
+# Authentication
+
+# MongoDB
+
+# Redis
+
+# Payment Gateways
+
+## IPaymu
+
+## Xendit
+
+## Duitku
