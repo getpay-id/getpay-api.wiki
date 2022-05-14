@@ -42,6 +42,14 @@ Jika kamu sudah memasang redis dan mongodb di lokal mu (tanpa docker image), atu
 uvicorn app.main:app --reload --port 5000
 ```
 
+7. Jalankan SAQ Worker
+
+SAQ worker dibutuhkan untuk mengeksekusi tugas latar belakang yang akan memperbarui status transaksi ke `2` (`expired`).
+
+```
+python runworker.py app.settings.Q1_SETTINGS
+```
+
 # Pengembangan Dengan Docker
 
 1. Pastikan sudah memasang [Docker](https://docs.docker.com/get-docker/) dan [Docker Compose](https://docs.docker.com/compose/install/)
