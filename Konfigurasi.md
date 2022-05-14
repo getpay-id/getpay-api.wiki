@@ -12,25 +12,13 @@ Dan isi environment yg ditandai `xxx`, lebih detail baca sampai bawah...
 
 # Debug Mode
 
-* Environment `DEBUG` untuk menandai aplikasi sedang dalam mode pengembangan. Kamu bisa mengatur nilai apa saja, seperti `1`, `0`, `blabla` ke environment. Jika `DEBUG` tersedia maka akan dianggap aplikasi ini berjalan dalam mode pengembangan. Jika ingin menonaktifkan mode ini, unset saja environment `DEBUG`.
+* Environment `DEBUG` untuk menandai aplikasi sedang dalam mode pengembangan. Untuk mengaktifkan mode `DEBUG` atur saja ke `1`, selain nilai itu akan dianggap salah alias dalam mode produksi.
 
 # Authentication
 
 * Environment `ADMIN_USERNAME`: Email pengguna.
 * Environment `ADMIN_PASSWORD`: Password pengguna (minimum 8 karakter).
-
-Oleh bawaan, service ini mendukung 2 metode autentikasi. 
-
-## 1. JSON Web Token (JWT)
-
-Untuk mendapatkan JWT kamu bisa meminta ke titik akhir `/v1/auth/signin`.
-Kirimkan `ADMIN_USERNAME` dan `ADMIN_PASSWORD` untuk mendapatkan akses token.
-
-> Note
->
-> Akses token JWT hanya bertahan 15 menit jika dalam mode `DEBUG`, jika dalam mode produksi token akan bertahan dalam 1 hari.
-
-## 2. API Key
+* Environment `JWT_SECRET_KEY`: Secret key untuk JWT. (minimum 30 karakter)
 
 
 # MongoDB
