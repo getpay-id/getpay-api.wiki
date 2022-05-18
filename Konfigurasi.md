@@ -12,13 +12,13 @@ Dan isi environment yg ditandai `xxx`, lebih detail baca sampai bawah...
 
 # Debug Mode
 
-* Environment `DEBUG` untuk menandai aplikasi sedang dalam mode pengembangan. Untuk mengaktifkan mode `DEBUG` atur saja ke `1`, selain nilai itu akan dianggap salah alias dalam mode produksi.
+* `DEBUG` untuk menandai aplikasi sedang dalam mode pengembangan. Untuk mengaktifkan mode `DEBUG` atur saja ke `1`, selain nilai itu akan dianggap salah alias dalam mode produksi.
 
 # Authentication
 
-* Environment `ADMIN_USERNAME`: Email pengguna.
-* Environment `ADMIN_PASSWORD`: Password pengguna (minimum 8 karakter).
-* Environment `JWT_SECRET_KEY`: Secret key untuk JWT. (minimum 30 karakter)
+* `ADMIN_USERNAME`: Email pengguna.
+* `ADMIN_PASSWORD`: Password pengguna (minimum 8 karakter).
+* `JWT_SECRET_KEY`: Secret key untuk JWT. (minimum 30 karakter)
 
 # Payment Gateways
 
@@ -30,5 +30,15 @@ Dan isi environment yg ditandai `xxx`, lebih detail baca sampai bawah...
 * `IPAYMU_CALLBACK_URL`: Callback url (default http://localhost:5000/callback/ipaymu)
 
 ## Xendit
+
+* `XENDIT_API_KEY`: API Key xendit dengan permission seperti gambar dibawah:
+
+<img width="601" alt="image" src="https://user-images.githubusercontent.com/37798612/168964847-098145ee-ef0b-4dca-8996-a97ce19fee00.png">
+
+* `XENDIT_SECRET_KEY`: Untuk verifikasi http request yg berasal dari xendit. a.k.a Callback verification token (lihat gambar)
+
+<img width="847" alt="image" src="https://user-images.githubusercontent.com/37798612/168965089-b53b697c-ec46-4c12-84c6-0b2ea4e0fad0.png">
+
+* `XENDIT_QRCODE_CALLBACK_URL`: Endpoint untuk menangani pembayaran dengan metode QRIS. (default: http://localhost:5000/callback/xendit/qr)
 
 ## Duitku
