@@ -27,7 +27,7 @@ Dan isi environment yg ditandai `xxx`, lebih detail baca sampai bawah...
 * `IPAYMU_URL`: Base URL API ipaymu. (default https://sandbox.ipaymu.com)
 * `IPAYMU_VIRTUAL_ACCOUNT`: VA Account (Dapatkan di dashboard ipaymu.com)
 * `IPAYMU_API_KEY`: API Key (Dapatkan di dashboard ipaymu.com)
-* `IPAYMU_CALLBACK_URL`: Callback url (default http://localhost:5000/callback/ipaymu)
+* `IPAYMU_CALLBACK_URL`: Callback url (default http://domain.com/callback/ipaymu)
 
 ## Xendit
 
@@ -39,6 +39,6 @@ Dan isi environment yg ditandai `xxx`, lebih detail baca sampai bawah...
 
 <img width="847" alt="image" src="https://user-images.githubusercontent.com/37798612/168965089-b53b697c-ec46-4c12-84c6-0b2ea4e0fad0.png">
 
-* `XENDIT_QRCODE_CALLBACK_URL`: Endpoint untuk menangani pembayaran dengan metode QRIS. (default: http://localhost:5000/callback/xendit/qr)
+* `XENDIT_QRCODE_CALLBACK_URL`: Endpoint untuk menangani pembayaran dengan metode QRIS. (default: http://domain./callback/xendit/qr)
 
 ## Duitku
