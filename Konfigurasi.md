@@ -39,6 +39,10 @@ Dan isi environment yg ditandai `xxx`, lebih detail baca sampai bawah...
 
 <img width="847" alt="image" src="https://user-images.githubusercontent.com/37798612/168965089-b53b697c-ec46-4c12-84c6-0b2ea4e0fad0.png">
 
-* `XENDIT_QRCODE_CALLBACK_URL`: Endpoint untuk menangani pembayaran dengan metode QRIS. (default: http://domain./callback/xendit/qr)
+* `XENDIT_QRCODE_CALLBACK_URL`: Endpoint untuk menangani pembayaran dengan metode QRIS. (default: http://domain.com/callback/xendit/qr)
 
 ## Duitku
+
+* `DUITKU_URL`: Base URL API (default https://sandbox.duitku.com)
+* `DUITKU_API_KEY`: API Key proyek.
+* `DUITKU_MERCHANT_CODE`: Kode merchant.
