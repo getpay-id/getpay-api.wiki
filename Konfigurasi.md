@@ -16,8 +16,6 @@ Dan isi environment yg ditandai `xxx`, lebih detail baca sampai bawah...
 
 # Authentication
 
-* `ADMIN_USERNAME`: Email pengguna.
-* `ADMIN_PASSWORD`: Password pengguna (minimum 8 karakter).
 * `JWT_SECRET_KEY`: Secret key untuk JWT. (minimum 30 karakter)
 
 # Payment Gateways
