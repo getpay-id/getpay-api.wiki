@@ -42,7 +42,7 @@ Jika kamu sudah memasang redis dan mongodb di lokal mu (tanpa docker image), atu
 6. Menambahkan Data Payment Gateway, Method dan Channel.
 
 ```
-python install.py
+python manage.py init
 ```
 
 7. Jalankan Service
@@ -56,7 +56,7 @@ uvicorn app.main:app --reload --port 5000
 SAQ worker dibutuhkan untuk mengeksekusi tugas latar belakang yang akan memperbarui status transaksi ke `expired` (`2`).
 
 ```
-python runworker.py app.settings.Q1_SETTINGS
+python runworker.py app.queue.q1.config.Q1_SETTINGS
 ```
 
 # Pengembangan Dengan Docker
