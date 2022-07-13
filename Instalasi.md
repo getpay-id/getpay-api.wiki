@@ -56,7 +56,7 @@ uvicorn app.main:app --reload --port 5000
 SAQ worker dibutuhkan untuk mengeksekusi tugas latar belakang yang akan memperbarui status transaksi ke `expired` (`2`).
 
 ```
-python runworker.py app.queue.q1.config.Q1_SETTINGS
+popol saq runworker --queue default
 ```
 
 # Pengembangan Dengan Docker
